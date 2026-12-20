@@ -37,6 +37,10 @@ I’m **Ragavan K**, a data analyst from Tamil Nadu, India. I automate monthly r
 
 <p><img src="./development.svg" alt="AI and development" width="100%"></p>
 
+### [Fieldnote · CSV data quality](https://github.com/ragavan11/Gen-AI)
+
+[Follow the sample audit](https://github.com/ragavan11/Gen-AI/blob/main/SAMPLE_REPORT.md) to see how duplicated orders affect revenue. The local Python profiler checks headers, completeness, duplicate rows and numeric distributions.
+
 ### [AI Job Agent](https://github.com/ragavan11/AI-Job-Agent)
 
 This app ranks jobs from five sources by skills, location, salary and experience. The [matching code](https://github.com/ragavan11/AI-Job-Agent/blob/main/backend/app/matching.py) explains each score. AI helps tailor the résumé and cover letter.
@@ -46,5 +50,10 @@ This app ranks jobs from five sources by skills, location, salary and experience
 The [retrieval pipeline](https://github.com/ragavan11/AI_Travel_Planner/blob/main/src/rag_pipeline.py) searches destination notes with FAISS before a language model drafts a daily itinerary around the traveller’s budget and interests.
 
 ---
+
+### More applications
+
+- [Workfield](https://github.com/ragavan11/job-portal) covers employer and applicant workflows with automated tests for SQLite and MySQL.
+- [Friendly AI Chatbot](https://github.com/ragavan11/Friendly_AI_Chatbot) teaches SQL, Excel, Python and interview skills with English and Tamil study examples.
 
 **Open to Data Analyst, MIS Analyst and Power BI roles.** [Get in touch on LinkedIn →](https://www.linkedin.com/in/k-ragavan/)
